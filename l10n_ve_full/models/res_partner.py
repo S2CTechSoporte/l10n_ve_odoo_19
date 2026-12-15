@@ -283,9 +283,10 @@ class ResPartner(models.Model):
                    
     @api.constrains('email')
     def _check_mail(self):
-        if self.email:
-            if not self.validate_email_addrs(self.email, 'email'):
-                raise UserError('El email es incorrecto. Ej: cuenta@dominio.xxx. Por favor intente de nuevo')
+        for partner in self:
+            if partner.email:
+                if not partner.validate_email_addrs(partner.email, 'email'):
+                    raise UserError('El email es incorrecto. Ej: cuenta@dominio.xxx. Por favor intente de nuevo')
 
     @api.depends('rif', 'company_id')
     def _compute_same_rif_partner_id(self):
