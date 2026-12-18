@@ -201,3 +201,28 @@ msgstr "Calle..."
 msgid "ZIP"
 msgstr "C.P"
 
+#. module: l10n_ve_dpt
+#. odoo-python
+#: code:addons/l10n_ve_dpt/models/res_partner.py:0
+msgid "Municipality '%(municipality)s' does not belong to state '%(state)s'."
+msgstr "El municipio '%(municipality)s' no pertenece al estado '%(state)s'."
+
+#. module: l10n_ve_dpt
+#. odoo-python
+#: code:addons/l10n_ve_dpt/models/res_partner.py:0
+msgid "Parish '%(parish)s' does not belong to municipality '%(municipality)s'."
+msgstr "La parroquia '%(parish)s' no pertenece al municipio '%(municipality)s'."
+
+#. module: l10n_ve_dpt
+#. odoo-python
+#: code:addons/l10n_ve_dpt/models/res_partner.py:0
+msgid "You must select a municipality before assigning parish '%(parish)s'."
+msgstr "Debe seleccionar un municipio antes de asignar la parroquia '%(parish)s'."
+
+#. module: l10n_ve_dpt
+#. odoo-python
+#: code:addons/l10n_ve_dpt/models/res_partner.py:0
+msgid "You must select a state before assigning municipality '%(municipality)s'."
+msgstr "Debe seleccionar un estado antes de asignar el municipio '%(municipality)s'."
+
+
